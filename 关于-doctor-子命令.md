@@ -68,7 +68,7 @@ OPTION:
 -a, --all                       检查整个 OpenStack 环境(默认选项)
 --profile                       只检查 OpenStack 的配置文件是否正确，且是全部节点的配置文件
 --service                       只检查 OpenStack 的服务状态，且是全部节点的服务
---controller                    只检查 controller 节点，可与 --profile 和 --service 配合使用
---compute                       只检查 compute 节点，可与 --profile 和 --service 配合使用
---network                       只检查 network 节点，可与 --profile 和 --service 配合使用
+--controller                    只检查 controller 节点，可与 [--profile | --service] 配合使用
+--compute                       只检查 compute 节点，可与 [--profile | --service] 配合使用
+--network                       只检查 network 节点，可与 [--profile | --service] 配合使用
 ```
