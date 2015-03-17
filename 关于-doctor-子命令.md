@@ -21,7 +21,7 @@ all                           检查所有状态，包括environment, cluster, s
 
 OPTION:
 -h, --help                    显示本帮助信息
--o, --output PATH/FILENAME     输出错误配置文件及位置、服务名称和状态及所在节点，并保存到指定文件，须指定文件和路径
+-o, --output PATH/FILENAME    输出错误配置文件及位置、服务名称和状态及所在节点，并保存到指定文件，须指定文件和路径
 ```
 
 #### all
