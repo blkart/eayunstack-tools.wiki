@@ -30,29 +30,29 @@ OPTION:
 -h, --help                    显示本帮助信息
 ```
 
-#### environment
+#### env
 
 ```
-# eayunstack doctor environment [option]
+# eayunstack doctor env [option]
 ```
 
 ```
 OPTION:
--a, --all                      检查整个系统环境(默认选项)
+-a, --all                      检查整个系统环境
 -n, --name ENVIRONMENT         检查单独某个服务或组件的状态
                                {ntp, network, SELinux, disk}
 -o, --output PATH/FILENAME     将输出信息保存到指定文件中
 ```
 
-#### cluster
+#### cls
 
 ```
-# eayunstack doctor cluster [OPTION]
+# eayunstack doctor cls [OPTION]
 ```
 
 ```
 OPTION:
--a, --all                      检查所有集群的状态(默认选项) 
+-a, --all                      检查所有集群的状态
 -n, --name CLUSTER             检查单个集群的状态
                                {mysql, rabbitmq, ceph, pacemaker}
 -o, --output PATH/FILENAME     将输出信息保存到指定文件中
