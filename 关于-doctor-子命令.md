@@ -7,7 +7,7 @@
 > * 在 Fuel 节点上进行安装该工具：可以对所有节点进行检测，即本文所描述的所有功能。
 > * 在各个节点上进行安装，分为下列情况：
 >   * 在 controller 节点上安装，对 environment/stack 进行的检测是对执行命令的节点本身 (以下称“本的节点”) 进行检测，对 cluster 可以进行所有集群的检测。
->   * 在除 controller 节点之外的节点安装，可以对 environment/stack 进行本地检查，且**不能**进行 cluster 的检查。
+>   * 在除 controller 节点之外的节点安装，只可以对 environment/stack 进行本地检查，且**不能**进行 cluster 的检查。
 
 ## 命令介绍
 
