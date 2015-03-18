@@ -1,3 +1,4 @@
 Welcome to the eayunstack-tools wiki!
 
 * [详细设计](详细设计)
+  * [关于 doctor 子命令](关于 doctor 子命令)
