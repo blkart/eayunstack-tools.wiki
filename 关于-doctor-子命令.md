@@ -10,10 +10,10 @@ usage: doctor [--help]
               {environment, cluster, stack, all}
 
 COMMAND:
-environment                   检查系统基本环境
-cluster                       检查集群状态
-stack                         检查 OpenStack 的状态（包括各组件配置文件及服务运行状态的检查）
-all                           检查所有状态，包括environment, cluster, stack,以及 stack 的所有相关配置文件
+env                   检查系统基本环境
+cls                   检查集群状态
+stack                 检查 OpenStack 的状态（包括各组件配置文件及服务运行状态的检查）
+all                   检查所有状态，包括environment, cluster, stack,以及 stack 的所有相关配置文件
 
 OPTION:
 -h, --help                    显示本帮助信息
