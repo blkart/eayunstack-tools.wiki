@@ -25,6 +25,8 @@ OPTION:
 
   * env
 
+  ##### 功能
+
   该子命令主要负责对EayunStack基础环境(environment)的检测，检测的对象及检测内容如下：
 
   |检测对象|检测内容|
@@ -46,9 +48,12 @@ OPTION:
 -n, --name ENVIRONMENT         检查单独某个服务或组件的状态
                                {ntp, network, selinux, disk}
 -o, --output PATH/FILENAME     将输出信息保存到指定文件中
+-h, --help                     显示本帮助信息
 ```
 
   * cls
+
+  ##### 功能
 
   该子命令主要负责对EayunStack环境中各集群运行状态的检测，检测的对象及检测内容如下：
   
@@ -71,9 +76,12 @@ OPTION:
 -n, --name CLUSTER             检查单个集群的状态
                                {mysql, rabbit, ceph, pacemaker}
 -o, --output PATH/FILENAME     将输出信息保存到指定文件中
+-h, --help                     显示本帮助信息
 ```
 
   * stack
+
+  ##### 功能
 
   该子命令主要负责对EayunStack环境中各OpenStack组件的配置文件的检查及服务运行状态的检测，检测对象及内容如下：
 
@@ -98,22 +106,32 @@ OPTION:
 
   ```
 OPTION:
--a, --all                       检查所有检测项
---profile                       检查 OpenStack 的配置文件是否正确
---service                       检查 OpenStack 的服务状态
---controller                    检查 controller 节点，可与 [--profile | --service] 配合使用
---compute                       检查 compute 节点，可与 [--profile | --service] 配合使用
---network                       检查 network 节点，可与 [--profile | --service] 配合使用
--o, --output PATH/FILENAME      将输出信息保存到指定文件中
+-a, --all                      检查所有检测项
+--profile                      检查 OpenStack 的配置文件是否正确
+--service                      检查 OpenStack 的服务状态
+--controller                   检查 controller 节点，可与 [--profile | --service] 配合使用
+--compute                      检查 compute 节点，可与 [--profile | --service] 配合使用
+--network                      检查 network 节点，可与 [--profile | --service] 配合使用
+-o, --output PATH/FILENAME     将输出信息保存到指定文件中
+-h, --help                     显示本帮助信息
 ```
 
   * all
+
+  ##### 功能
+
+  同时检查env, cls, stack对应的所有检测项
 
   ##### 命令格式
 
   ```
 # eayunstack doctor all
-检查所有状态，包括 environment, cluster, stack，以及 stack 的所有相关配置文件
+```
+
+  ```
+OPTION:
+-o, --output PATH/FILENAME     将输出信息保存到指定文件中
+-h, --help                     显示本帮助信息
 ```
 
 * * *
