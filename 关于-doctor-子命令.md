@@ -25,12 +25,14 @@ OPTION:
 
   * env
 
-  该命令主要负责对EayunStack基础环境(environment)的检测，检测的对象及检测内容如下：
+  该子命令主要负责对EayunStack基础环境(environment)的检测，检测的对象及检测内容如下：
 
- * ntp：ntp服务运行状态
- * network：各网卡状态及网络连通性
- * selinux：当前模式及配置文件中所配置的模式
- * disk：“/”文件系统的空间使用率
+  |检测对象|检测内容|
+  |-------|-------|
+  |ntp|ntp服务运行状态|
+  |network|各网卡状态及网络连通性|
+  |selinux|当前模式及配置文件中所配置的模式|
+  |disk|“/”文件系统的空间使用率|
 
   ##### 命令格式
 
@@ -48,6 +50,15 @@ OPTION:
 
   * cls
 
+  该子命令主要负责对EayunStack环境中各集群运行状态的检测，检测的对象及检测内容如下：
+  
+  |检测对象|检测内容|
+  |-------|-------|
+  |mysql|mysql集群运行状态|
+  |rabbit|rabbit集群运行状态|
+  |ceph|ceph集群运行状态|
+  |pacemaker|pacemaker集群运行状态|
+
   ##### 命令格式
 
   ```
@@ -58,11 +69,26 @@ OPTION:
 OPTION:
 -a, --all                      检查所有检测项
 -n, --name CLUSTER             检查单个集群的状态
-                               {mysql, rabbitmq, ceph, pacemaker}
+                               {mysql, rabbit, ceph, pacemaker}
 -o, --output PATH/FILENAME     将输出信息保存到指定文件中
 ```
 
   * stack
+
+  该子命令主要负责对EayunStack环境中各OpenStack组件的配置文件的检查及服务运行状态的检测，检测对象及内容如下：
+
+  |检测对象|检测内容|
+  |-------|-------|
+  |keystone|keystone配置文件；keystone相关服务运行状态|
+  |glance|glance配置文件；glance相关服务运行状态|
+  |neutron|neutron配置文件；neutron相关服务运行状态|
+  |nova|nova配置文件；nova相关服务运行状态|
+  |cinder|cinder配置文件；cinder相关服务运行状态|
+  |ceilometer|ceilometer配置文件；ceilometer相关服务运行状态|
+
+  > **重要**
+  >
+  > 不同角色的节点执行该命令时所检测的组件不同，例如在compute节点执行该命令，只对neutron及nova两个组件进行检测。
 
   ##### 命令格式
 
@@ -73,11 +99,11 @@ OPTION:
   ```
 OPTION:
 -a, --all                       检查所有检测项
---profile                       只检查 OpenStack 的配置文件是否正确，且是全部节点的配置文件
---service                       只检查 OpenStack 的服务状态，且是全部节点的服务
---controller                    只检查 controller 节点，可与 [--profile | --service] 配合使用
---compute                       只检查 compute 节点，可与 [--profile | --service] 配合使用
---network                       只检查 network 节点，可与 [--profile | --service] 配合使用
+--profile                       检查 OpenStack 的配置文件是否正确
+--service                       检查 OpenStack 的服务状态
+--controller                    检查 controller 节点，可与 [--profile | --service] 配合使用
+--compute                       检查 compute 节点，可与 [--profile | --service] 配合使用
+--network                       检查 network 节点，可与 [--profile | --service] 配合使用
 -o, --output PATH/FILENAME      将输出信息保存到指定文件中
 ```
 
