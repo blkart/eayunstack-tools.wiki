@@ -4,6 +4,8 @@
 
 该命令用来对EayunStack环境的配置及运行状态进行快速检查，便于环境维护人员在环境出现问题时对故障点进行快速定位，缩短故障排除的时间。该命令只负责检测工作，不对环境做任何修改，通过该工具确认故障点后，需要维护人员进行故障排除。
 
+##### 命令格式
+
 ```
 # eayunstack docter --help
 usage: doctor [--help]
@@ -23,19 +25,30 @@ OPTION:
 
   * env
 
+  该命令主要负责对EayunStack基础环境(environment)的检测，检测的对象及检测内容如下：
+
+ * ntp：ntp服务运行状态
+ * network：各网卡状态及网络连通性
+ * selinux：当前模式及配置文件中所配置的模式
+ * disk：“/”文件系统的空间使用率
+
+  ##### 命令格式
+
   ```
 # eayunstack doctor env [option]
 ```
 
   ```
 OPTION:
--a, --all                      检查整个系统环境
+-a, --all                      检查所有检测项
 -n, --name ENVIRONMENT         检查单独某个服务或组件的状态
-                               {ntp, network, SELinux, disk}
+                               {ntp, network, selinux, disk}
 -o, --output PATH/FILENAME     将输出信息保存到指定文件中
 ```
 
   * cls
+
+  ##### 命令格式
 
   ```
 # eayunstack doctor cls [OPTION]
@@ -43,7 +56,7 @@ OPTION:
 
   ```
 OPTION:
--a, --all                      检查所有集群的状态
+-a, --all                      检查所有检测项
 -n, --name CLUSTER             检查单个集群的状态
                                {mysql, rabbitmq, ceph, pacemaker}
 -o, --output PATH/FILENAME     将输出信息保存到指定文件中
@@ -51,13 +64,15 @@ OPTION:
 
   * stack
 
+  ##### 命令格式
+
   ```
 # eayunstack doctor stack [OPTION]
 ```
 
   ```
 OPTION:
--a, --all                       检查整个 OpenStack 环境
+-a, --all                       检查所有检测项
 --profile                       只检查 OpenStack 的配置文件是否正确，且是全部节点的配置文件
 --service                       只检查 OpenStack 的服务状态，且是全部节点的服务
 --controller                    只检查 controller 节点，可与 [--profile | --service] 配合使用
@@ -67,6 +82,8 @@ OPTION:
 ```
 
   * all
+
+  ##### 命令格式
 
   ```
 # eayunstack doctor all
