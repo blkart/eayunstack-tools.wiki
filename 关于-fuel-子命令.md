@@ -13,7 +13,7 @@ usage: eayunstack fuel [--help]
                        {backup, restore}
 
 COMMAND:
-backup      对 Fuel Master 进行备份
+backup      新建/列出 Fuel Master 的备份
 restore     恢复某一个备份
 
 OPTION:
@@ -44,11 +44,10 @@ OPTION:
 # eayunstack fuel backup --help
 usage: eayunstack fuel backup [PATH]
 
-(blank)              备份到默认路径 /fuel_backup
-
 OPTION:
--h, --help           显示帮助信息
+-n, --new            新建一个备份到默认路径 /fuel_backup
 -l, --list           列出所有备份
+-h, --help           显示帮助信息
 ```
 
 ### restore
