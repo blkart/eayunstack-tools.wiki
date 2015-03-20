@@ -45,13 +45,14 @@ OPTION:
 usage: eayunstack fuel backup [PATH]
 
 (blank)              备份到默认路径 /var/backup/fuel
-/path/to/backup      备份到本地的指定路径
-user@server:/path    备份到远程服务器的指定路径
 
 OPTION:
 -h, --help           显示帮助信息
 -l, --list           列出所有备份
 ```
+
+> #### 注意：
+> 本工具不提供指定备份路径的功能。
 
 ### restore
 
@@ -69,5 +70,5 @@ OPTION:
 # eayunstack fuel restore --help
 usage: eayunstack fuel restore [PATH]
 
-/path/to/backup    备份的路径，必需指定
+(blank)      备份的路径，使用默认路径
 ```
