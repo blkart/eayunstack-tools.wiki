@@ -111,7 +111,7 @@ OPTION:
 --service                      检查 OpenStack 的服务状态
 --controller                   检查 controller 节点，可与 [--profile | --service] 配合使用
 --compute                      检查 compute 节点，可与 [--profile | --service] 配合使用
---network                      检查 network 节点，可与 [--profile | --service] 配合使用
+--ceilometer                   检查 ceilometer 节点，可与 [--profile | --service] 配合使用
 -o, --output PATH/FILENAME     将输出信息保存到指定文件中
 -h, --help                     显示本帮助信息
 ```
