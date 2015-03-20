@@ -44,7 +44,7 @@ OPTION:
 # eayunstack fuel backup --help
 usage: eayunstack fuel backup [PATH]
 
-(blank)              备份到默认路径 /var/backup/fuel
+(blank)              备份到默认路径 /fuel_backup
 
 OPTION:
 -h, --help           显示帮助信息
