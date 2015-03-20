@@ -47,6 +47,10 @@ usage: eayunstack fuel backup [PATH]
 (blank)              备份到默认路径 /var/backup/fuel
 /path/to/backup      备份到本地的指定路径
 user@server:/path    备份到远程服务器的指定路径
+
+OPTION:
+-h, --help           显示帮助信息
+-l, --list           列出所有备份
 ```
 
 ### restore
@@ -57,7 +61,7 @@ user@server:/path    备份到远程服务器的指定路径
 
 * Fuel 的版本和备份时的**发布版本一致**；
 * 没有正在进行的**部署任务**；
-* 备份路径下至少有 11 GB 的空间。
+* 在 /var 路径下至少有 11 GB 的空间。
 
 #### 命令的使用
 
