@@ -68,7 +68,10 @@ OPTION:
 
 ```
 # eayunstack fuel restore --help
-usage: eayunstack fuel restore [PATH]
+usage: eayunstack fuel restore (blank)
 
 (blank)      备份的路径，使用默认路径
+
+OPTION:
+-h, --help   显示帮助信息
 ```
