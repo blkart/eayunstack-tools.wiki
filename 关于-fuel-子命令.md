@@ -9,7 +9,7 @@
 
 ```
 # eayunstack fuel --help
-usage: eayunstack fuel [--help]
+usage: eayunstack fuel [-h]
                        {backup, restore}
 
 COMMAND:
@@ -42,7 +42,7 @@ OPTION:
 
 ```
 # eayunstack fuel backup --help
-usage: eayunstack fuel backup [PATH]
+usage: eayunstack fuel backup [-n] [-l] [-h]
 
 OPTION:
 -n, --new            新建一个备份到默认路径 /fuel_backup
@@ -64,7 +64,7 @@ OPTION:
 
 ```
 # eayunstack fuel restore --help
-usage: eayunstack fuel restore [PATH]
+usage: eayunstack fuel restore [-h] PATH_TO_BACKUP
 
 /path/to/backup      备份的路径，使用默认路径
 
