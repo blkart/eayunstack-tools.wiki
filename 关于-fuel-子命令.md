@@ -67,6 +67,6 @@ OPTION:
 usage: eayunstack fuel restore [-h] PATH_TO_BACKUP
 
 OPTION:
--n, --number         指定备份的编号(编号通过 eayunstack backup -n 获得)
+-i, --id             指定备份的编号(编号通过 eayunstack backup -n 获得)
 -h, --help           显示帮助信息
 ```
