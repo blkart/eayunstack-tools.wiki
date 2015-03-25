@@ -45,7 +45,7 @@ OPTION:
 usage: eayunstack fuel backup [-n] [-l] [-h]
 
 OPTION:
--n, --new            新建一个备份到默认路径 /fuel_backup
+-n, --new            新建一个备份到默认路径 /var/backup/fuel
 -l, --list           列出所有备份
 -h, --help           显示帮助信息
 ```
@@ -66,8 +66,7 @@ OPTION:
 # eayunstack fuel restore --help
 usage: eayunstack fuel restore [-h] PATH_TO_BACKUP
 
-/path/to/backup      备份的路径，使用默认路径
-
 OPTION:
+-n, --number         指定备份的编号(编号通过 eayunstack backup -n 获得)
 -h, --help           显示帮助信息
 ```
