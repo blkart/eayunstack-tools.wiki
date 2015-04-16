@@ -1,5 +1,6 @@
 # EayunStack-Tools BluePrint
 
+***
 ##### No.1 在任意节点上查看本地节点IDRAC地址
 
 * 需求描述：在任意节点执行一条命令查看该节点的IDRAC地址。
