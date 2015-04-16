@@ -1,6 +1,6 @@
 # EayunStack-Tools BluePrint
 
-**No.1** 在任意节点上查看本地节点IDRAC地址
+##### No.1 在任意节点上查看本地节点IDRAC地址
 
 * 需求描述：在任意节点执行一条命令查看该节点的IDRAC地址。
 * 需求分析：在所有节点存放一份IDRAC与MAC地址的对应关系表，执行命令时根据该节点MAC地址到对应关系表中查找该节点的IDRAC地址。
@@ -10,7 +10,7 @@
 * 备注：
 
 ***
-**No.2** 增加在某个节点上ReStart OpenStack节点的功能
+##### No.2 增加在某个节点上ReStart OpenStack节点的功能
 
 * 需求描述：在某个各节点上执行一条命令ReStart OpenStack环境中的某个或某些节点。
 * 需求分析：可以在Feul节点提供该功能，通过ssh方式向对应节点发重启命令即可。
