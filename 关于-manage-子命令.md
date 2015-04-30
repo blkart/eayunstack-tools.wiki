@@ -51,17 +51,26 @@ OPTIONS:
 -h, --help          显示帮助信息
 ```
 
-### image
+### ami
 
 对上传 AMI 镜像的命令进行封装，使用更简单。
 
 命令的使用：
 
 ```
-# eayunstack manage volume --help
-usage: eayunstack manage volume [-h] 
+# eayunstack manage ami --help
+usage: eayunstack manage ami [-h] 
+                                [--kernel-file <FILENAME>]
+                                [--initrd-file <FILENAME>]
+                                [--image-file <FILENAME>]
+                                [-n, --name <IMAGE_NAME>]
 
-...
+Optional arguments:
+--kernel-file <FILENAME>
+--initrd-file <FILENAME>
+--image-file <FILENAME>
+-n, --name <IMAGE_NAME>
+-h, --help 
 ```
 
 ### evacuation
