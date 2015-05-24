@@ -77,6 +77,17 @@
 
 * 创建新存储池
 
+  * 创建存储池目录
+ 
+    ```
+    # mkdir /home/libvirt/isos
+    # mkdir /home/libvirt/images
+    ```
+ 
+  * 通过virt-manager创建新的存储池。
+
+* 将EayunStack安装介质（EayunStack-XX.iso）拷贝到iso目录（/home/libvirt/isos/）
+
 * 创建虚拟机
 
   按照下表配置信息创建对应虚拟机
