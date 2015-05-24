@@ -75,6 +75,8 @@
   * Private Network
   * Ceph Cluster Network
 
+* 创建新存储池
+
 * 创建虚拟机
 
   按照下表配置信息创建对应虚拟机
