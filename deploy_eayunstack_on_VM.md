@@ -94,7 +94,7 @@
 
   |节点角色|虚拟机数量|CPU(Core)|MEM(M)|DISK(G)|NIC0|NIC1|NIC2|NIC3|NIC4|系统引导方式|
   |----|----|----|----|----|----|----|----|----|----|----|----|
-  |Fuel|1|8|4096|500|PXE+Management|br0|N/A|N/A|N/A|CD/DVD|
+  |Fuel|1|8|4096|500|PXE+Management|br0|N/A|N/A|N/A|CD/DVD(仅第一次)|
   |Controller|3|8|4096|500|PXE+Management|br0|Storage|Private|N/A|NIC0|
   |Compute|2|8|2048|500|PXE+Management|br0|Storage|Private|N/A|NIC0|
   |Ceph-osd|3|8|2048|500|PXE+Management|br0|Storage|Private|Ceph Cluster|NIC0|
