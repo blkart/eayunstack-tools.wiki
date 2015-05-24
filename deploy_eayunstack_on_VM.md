@@ -98,4 +98,4 @@
   |Controller|3|8|4096|500|PXE+Management|br0|Storage|Private|N/A|NIC0|
   |Compute|2|8|2048|500|PXE+Management|br0|Storage|Private|N/A|NIC0|
   |Ceph-osd|3|8|2048|500|PXE+Management|br0|Storage|Private|Ceph Cluster|NIC0|
-  |Mongo|1|8|2048|500|PXE+Management|br0|Storage|Private|N/A|NIC0|
+  |Mongo|1|8|4096|500|PXE+Management|br0|Storage|Private|N/A|NIC0|
