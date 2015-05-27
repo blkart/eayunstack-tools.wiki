@@ -10,7 +10,7 @@
 
 * 在物理机（以下简称**宿主机**）上安装CentOS7操作系统（Minimal）
 
-* 登录CentOS7系统，将系统安装介质挂载为本地YUM源
+* 登录CentOS7系统，将系统安装介质挂载为本地YUM源mzcwlong@vip.qq.com
 
 * 安装"Virtualization Host"软件包组
 
@@ -28,7 +28,7 @@
 * 本地系统安装virt-manager，连接服务器
 
   ```
-  # yun -y install virt-manager
+  # yum -y install virt-manager
   ```
 
 * 为宿主机与外部通信的网卡配置网卡桥接
